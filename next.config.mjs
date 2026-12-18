@@ -1,9 +1,7 @@
-
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   turbopack: {
-    root: "E:/3D-Building-Test/3d-building",
-
+    root: process.cwd(),
     rules: {
       "*.css": {
         loaders: ["@tailwindcss/turbopack"],
