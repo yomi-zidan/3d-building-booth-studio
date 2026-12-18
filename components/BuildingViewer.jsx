@@ -25,7 +25,7 @@ import { FBXLoader } from "three/examples/jsm/loaders/FBXLoader";
 // MODEL SETTINGS
 // ==========================================
 
-const DEFAULT_MODEL_PATH = "/models/0booth022test.fbx";
+const DEFAULT_MODEL_PATH =   "https://huggingface.co/YomnaaZ/3d-building-assets/resolve/main/0booth022test.fbx";
 
 // ==========================================
 // MATERIAL LIBRARY
